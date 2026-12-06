@@ -1,0 +1,16 @@
+RegionCode,RegionName,TileCol,TileRow,ShortName,Multiplier,PeakCharge,FitErrorP,FitCorrelation,FitDays,FitEnd
+A,East of England,3,4,East,1.9403,13.988,4.33,0.9123,28,2026-12-05
+B,East Midlands,2,4,E Mids,1.8391,14.909,4.14,0.9167,28,2026-12-05
+C,London,2,5,London,1.8391,12.909,4.16,0.9103,28,2026-12-05
+D,Merseyside and North Wales,0,3,N Wales,2.038,14.032,4.48,0.9103,28,2026-12-05
+E,West Midlands,1,4,W Mids,1.9392,12.923,4.32,0.9094,28,2026-12-05
+F,North East England,2,2,NE Eng,1.9392,12.923,4.32,0.9094,28,2026-12-05
+G,North West England,1,2,NW Eng,1.9392,12.923,4.32,0.9094,28,2026-12-05
+H,Southern England,1,5,South,1.9392,12.923,4.32,0.9094,28,2026-12-05
+J,South East England,3,5,SE Eng,2.0378,13.005,4.49,0.9076,28,2026-12-05
+K,South Wales,0,4,S Wales,2.0378,13.005,4.49,0.9076,28,2026-12-05
+L,South West England,0,5,SW Eng,2.1274,12.192,4.56,0.904,28,2026-12-05
+M,Yorkshire,2,3,Yorks,1.8391,13.909,4.15,0.9135,28,2026-12-05
+N,South Scotland,1,1,S Scot,1.9403,13.988,4.33,0.9123,28,2026-12-05
+P,North Scotland,1,0,N Scot,2.227,13.2,4.73,0.9054,28,2026-12-05
+W,Wholesale market (no tariff),-1,-1,Wholesale,1.0,0.0,0.0,1.0,0,
