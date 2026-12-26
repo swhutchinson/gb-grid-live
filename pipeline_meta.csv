@@ -1,0 +1,2 @@
+RunUTC,NewestPriceUTC,LastSettledDate,PlanDate,ForecastMadeUTC,ModelVersion,RunLocal,NewestPriceLocal,ForecastMadeLocal,MissingPriceHalfHours,MissingForecastHalfHours
+2026-12-26T12:53Z,2026-12-26T12:30Z,2026-12-25,2026-12-26,2026-12-25T21:59Z,lgbm-v1,26 Dec 12:53,26 Dec 13:00,25 Dec 21:59,24,0
